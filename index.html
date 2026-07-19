@@ -1,0 +1,1645 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StadiumSense AI - The Intelligent Stadium Operating System</title>
+  <!-- FontAwesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       TOP PRESENTATION SHELL
+       ========================================== -->
+  <div class="showcase-container">
+    <header class="showcase-header">
+      <div class="brand-wrapper">
+        <div class="brand-logo">S</div>
+        <div class="brand-info">
+          <span class="brand-name">StadiumSense AI</span>
+          <span class="brand-tagline">Operating System Showcase</span>
+        </div>
+      </div>
+
+      <!-- View Switchers -->
+      <nav class="view-tabs" aria-label="Main Navigation">
+        <button class="view-tab" data-view="case-study" aria-label="UX Case Study View">
+          <i class="fas fa-file-alt"></i> Case Study
+        </button>
+        <button class="view-tab active" data-view="interactive-app" aria-label="Interactive Prototype View">
+          <i class="fas fa-desktop"></i> Interactive App
+        </button>
+        <button class="view-tab" data-view="design-system" aria-label="Design System Showcase View">
+          <i class="fas fa-swatchbook"></i> Design System
+        </button>
+      </nav>
+
+      <!-- App Controls -->
+      <div class="header-controls">
+        <button id="access-toggle" class="btn-icon" title="Toggle High Contrast Mode" aria-label="Toggle Accessibility mode">
+          <i class="fas fa-universal-access"></i>
+        </button>
+        <button id="theme-toggle" class="btn-icon" title="Toggle Light/Dark Theme" aria-label="Toggle theme">
+          <i class="fas fa-sun"></i>
+        </button>
+        <div style="font-size: 0.75rem; color: var(--text-muted); border-left: 1px solid var(--border-color); padding-left: 12px;">
+          Press <kbd style="background:var(--bg-input); padding: 2px 6px; border-radius:4px; font-size:0.7rem; font-family:monospace; border: 1px solid var(--border-color)">Cmd+K</kbd> for actions
+        </div>
+      </div>
+    </header>
+
+    <main class="showcase-content">
+      
+      <!-- ==========================================
+           VIEW 1: UX CASE STUDY & RATIONALE
+           ========================================== -->
+      <section id="case-study" class="view-section">
+        <div class="case-study-hero">
+          <span class="badge-hackathon">PromptWars 2026 Challenge 4</span>
+          <h1>StadiumSense AI Design Hub</h1>
+          <p>The Intelligent Stadium Operating System transforming crowd dynamics, fan convenience, emergency logistics, and tournament ops at football's grandest stages.</p>
+        </div>
+
+        <div class="case-study-grid">
+          
+          <!-- Product Vision -->
+          <div class="study-card study-card-wide">
+            <h3><i class="fas fa-eye text-cyan"></i> Strategic Vision & Problem Statement</h3>
+            <p>During massive international sports tournaments (e.g. FIFA World Cup 2026), stadiums face critical operational challenges. High crowd volumes lead to congested entry points, long queues at concession stands, language barriers for international fans, and potential security lapses. Standard apps are fragmented, offering static maps and isolated ticket services.</p>
+            <p><strong>StadiumSense AI</strong> addresses this through a consolidated, real-time operating system. By integrating edge sensors, Generative AI assistance, crowd-prediction models, and accessible indoor pathfinding, the platform connects fans, security personnel, volunteers, and tournament organizers in a unified, responsive ecosystem.</p>
+          </div>
+
+          <!-- User Personas -->
+          <div class="study-card study-card-wide">
+            <h3><i class="fas fa-users text-green"></i> Target User Personas & Flows</h3>
+            <p>A successful design system must cater to four distinct stakeholders. Our layout adapts contextually based on the user profile:</p>
+            <div class="personas-grid">
+              <div class="persona-item fan">
+                <div class="persona-header">
+                  <div class="persona-avatar">🎫</div>
+                  <div class="persona-title">
+                    <h5>Mateo Silva</h5>
+                    <span>International Fan (Brazil)</span>
+                  </div>
+                </div>
+                <p class="persona-quote">"I want to find my seat and buy food without getting lost or waiting in 30-minute lines."</p>
+                <p>Needs: Dynamic ticketing, multi-language translation, indoor seat guidance, concessions waiting time.</p>
+              </div>
+              <div class="persona-item organizer">
+                <div class="persona-header">
+                  <div class="persona-avatar">👔</div>
+                  <div class="persona-title">
+                    <h5>Sarah Jenkins</h5>
+                    <span>Tournament Director</span>
+                  </div>
+                </div>
+                <p class="persona-quote">"I need an operational birds-eye view to coordinate cleaners, volunteers, and resolve crowd issues."</p>
+                <p>Needs: High-level incident response summaries, staff resource allocation, inventory tracking, event logs.</p>
+              </div>
+              <div class="persona-item security">
+                <div class="persona-header">
+                  <div class="persona-avatar">👮</div>
+                  <div class="persona-title">
+                    <h5>Marcus Cole</h5>
+                    <span>Chief Security Officer</span>
+                  </div>
+                </div>
+                <p class="persona-quote">"Real-time heatmaps help us identify bottlenecks before they turn into stampedes."</p>
+                <p>Needs: Congestion prediction models, live security alerts, emergency evacuation routing control.</p>
+              </div>
+              <div class="persona-item volunteer">
+                <div class="persona-header">
+                  <div class="persona-avatar">🙋</div>
+                  <div class="persona-title">
+                    <h5>Yuki Tanaka</h5>
+                    <span>Operations Volunteer</span>
+                  </div>
+                </div>
+                <p class="persona-quote">"I translate alerts and direct lost fans. Having translations right on my phone is key."</p>
+                <p>Needs: Multilingual instant translate tools, real-time navigation shortcuts, dispatch notices.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Information Architecture -->
+          <div class="study-card study-card-half">
+            <h3><i class="fas fa-sitemap text-cyan"></i> Information Architecture (IA)</h3>
+            <p>A unified navigation structure ensuring critical screens (like Emergency Center) are accessible in a single tap.</p>
+            <div class="flow-diagram-container">
+              <div class="flow-chart">
+                <div class="flow-node">Landing Portal <span>Public Web</span></div>
+                <div class="flow-arrow">➔</div>
+                <div class="flow-node">User Sign In <span>Context Switcher</span></div>
+                <div class="flow-arrow">➔</div>
+                <div class="flow-node">
+                  Dashboard Core
+                  <span style="color:var(--color-secondary)">Fan App / Ops Console</span>
+                </div>
+              </div>
+              <ul style="margin-top: 16px; font-size:0.8rem;">
+                <li><strong>Fan Portal:</strong> Ticket Detail ➜ Nearby Amenities ➜ Navigation ➜ Assistant Chat</li>
+                <li><strong>Operations Suite:</strong> Crowd Heatmaps ➜ Incident Logs ➜ Staffing Charts ➜ AI Reports</li>
+                <li><strong>Emergency Protocol:</strong> Global SOS Banner ➜ Voice Broadcasting ➜ Route Overlays</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Design Rationale -->
+          <div class="study-card study-card-half">
+            <h3><i class="fas fa-palette text-amber"></i> Color & Rationale Psychology</h3>
+            <p>Our theme leverages contrast and clarity to maintain trust and utility:</p>
+            <ul>
+              <li><strong>Deep Blue:</strong> Grounded baseline background, suggesting a solid, secure platform.</li>
+              <li><strong>Electric Cyan:</strong> Primary action color. Highly visible on light and dark screens to represent AI paths.</li>
+              <li><strong>Emerald Green:</strong> Represents normal operational status, safe exits, and verified states.</li>
+              <li><strong>Amber:</strong> Flags bottlenecks, queue lines warning, and warnings.</li>
+              <li><strong>Red:</strong> SOS states, critical safety updates, danger flags.</li>
+            </ul>
+            <p><strong>Aesthetics:</strong> Glassmorphism panels provide layered hierarchy without cluttering viewports. High-contrast themes cater to visually impaired users.</p>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ==========================================
+           VIEW 2: INTERACTIVE HIGH-FIDELITY APP
+           ========================================== -->
+      <section id="interactive-app" class="view-section active">
+        <div class="app-simulation-shell">
+          
+          <!-- Simulation Sidebar -->
+          <aside class="sim-sidebar">
+            <div class="sim-nav-group">
+              <span class="sim-nav-header">Public Website</span>
+              <a href="#" class="sim-nav-item active" data-page="landing-page" aria-label="Simulated Landing Page">
+                <i class="fas fa-home"></i> <span>1. Landing Page</span>
+              </a>
+              
+              <span class="sim-nav-header">Fan Experience</span>
+              <a href="#" class="sim-nav-item" data-page="fan-dashboard" aria-label="Simulated Fan Dashboard">
+                <i class="fas fa-user-circle"></i> <span>2. Fan Dashboard</span>
+              </a>
+              <a href="#" class="sim-nav-item" data-page="ai-assistant" aria-label="Simulated AI Assistant">
+                <i class="fas fa-robot"></i> <span>3. AI Assistant</span>
+              </a>
+              <a href="#" class="sim-nav-item" data-page="indoor-navigation" aria-label="Simulated Indoor Navigation">
+                <i class="fas fa-route"></i> <span>4. Indoor Navigation</span>
+              </a>
+              
+              <span class="sim-nav-header">Operations Console</span>
+              <a href="#" class="sim-nav-item" data-page="crowd-intelligence" aria-label="Simulated Crowd Intelligence">
+                <i class="fas fa-fire"></i> <span>5. Crowd Intelligence</span>
+              </a>
+              <a href="#" class="sim-nav-item" data-page="emergency-center" aria-label="Simulated Emergency Center">
+                <i class="fas fa-exclamation-triangle"></i> <span>6. Emergency Center</span>
+              </a>
+              <a href="#" class="sim-nav-item" data-page="organizer-dashboard" aria-label="Simulated Organizer Dashboard">
+                <i class="fas fa-clipboard-list"></i> <span>7. Organizer Console</span>
+              </a>
+              <a href="#" class="sim-nav-item" data-page="analytics-dashboard" aria-label="Simulated Analytics Dashboard">
+                <i class="fas fa-chart-pie"></i> <span>8. Analytics Suite</span>
+              </a>
+              <a href="#" class="sim-nav-item" data-page="settings-page" aria-label="Simulated Settings Page">
+                <i class="fas fa-cog"></i> <span>9. Settings & Config</span>
+              </a>
+
+              <!-- Extended features added -->
+              <span class="sim-nav-header">Extended Features</span>
+              <a href="#" class="sim-nav-item" data-page="ticket-page" aria-label="Ticket Page">
+                <i class="fas fa-ticket-alt"></i> <span>10. Digital Ticket</span>
+              </a>
+              <a href="#" class="sim-nav-item" data-page="seat-finder" aria-label="Seat Finder">
+                <i class="fas fa-chair"></i> <span>11. Seat Finder</span>
+              </a>
+              <a href="#" class="sim-nav-item" data-page="parking-booking" aria-label="Parking Booking">
+                <i class="fas fa-parking"></i> <span>12. Parking Booking</span>
+              </a>
+              <a href="#" class="sim-nav-item" data-page="food-ordering" aria-label="Food Ordering">
+                <i class="fas fa-hamburger"></i> <span>13. Food Ordering</span>
+              </a>
+              <a href="#" class="sim-nav-item" data-page="merch-store" aria-label="Merchandise Store">
+                <i class="fas fa-store"></i> <span>14. Merchandise Store</span>
+              </a>
+              <a href="#" class="sim-nav-item" data-page="user-profile" aria-label="User Profile">
+                <i class="fas fa-user"></i> <span>15. User Profile</span>
+              </a>
+              <a href="#" class="sim-nav-item" data-page="notifications" aria-label="Notifications Center">
+                <i class="fas fa-bell"></i> <span>16. Notifications</span>
+              </a>
+              <a href="#" class="sim-nav-item" data-page="login-screen" aria-label="Login Screen">
+                <i class="fas fa-sign-in-alt"></i> <span>17. Login / Sign Up</span>
+              </a>
+            </div>
+
+            <!-- Profile Widget -->
+            <div style="padding: 16px; border-top: 1px solid var(--border-color); display:flex; align-items:center; gap: 12px;">
+              <div style="width: 32px; height: 32px; border-radius:50%; background: var(--color-secondary); display:flex; align-items:center; justify-content:center; color:white; font-weight:700; font-size:0.8rem;">U</div>
+              <div class="brand-info">
+                <span style="font-size:0.8rem; font-weight:700;">Local Simulator</span>
+                <span style="font-size:0.65rem; color:var(--text-muted);">Matchday Active</span>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Main Simulation Panel -->
+          <main class="sim-main-panel" aria-label="Simulated Page View">
+            
+            <!-- SIM PAGE 1: LANDING PAGE -->
+            <div id="landing-page" class="sim-page active">
+              <div class="landing-hero">
+                <div class="landing-hero-content">
+                  <span class="badge-hackathon">StadiumSense AI</span>
+                  <h1>The Intelligent Stadium Operating System</h1>
+                  <p>Harnessing Generative AI, real-time edge crowd heatmaps, and adaptive routing to redefine stadium operations and fan experience for major global tournaments.</p>
+                  <div style="display:flex; gap:16px;">
+                    <button class="btn-primary" onclick="switchSimPage('fan-dashboard')">Explore Fan App</button>
+                    <button class="btn-secondary" onclick="switchSimPage('organizer-dashboard')">Enter Ops Suite</button>
+                  </div>
+                </div>
+
+                <!-- Live KPI Cards (animated) + AI Overview Panel -->
+                <div class="kpi-and-ai-row">
+
+                  <div class="kpi-cards" aria-label="Live stadium KPIs">
+                    <div class="kpi-card" data-kpi="crowd-density" title="Crowd Density">
+                      <div class="kpi-label">Crowd Density</div>
+                      <div class="kpi-value" data-value="82">0%</div>
+                      <div class="kpi-sub">Live sensors · updated 1m ago</div>
+                    </div>
+                    <div class="kpi-card" data-kpi="parking" title="Parking Occupancy">
+                      <div class="kpi-label">Parking</div>
+                      <div class="kpi-value" data-value="76">0%</div>
+                      <div class="kpi-sub">Spaces monitored · 12 lots</div>
+                    </div>
+                    <div class="kpi-card" data-kpi="security-alerts" title="Security Alerts">
+                      <div class="kpi-label">Security Alerts</div>
+                      <div class="kpi-value" data-value="0">0</div>
+                      <div class="kpi-sub">Active incidents · last 10m</div>
+                    </div>
+                    <div class="kpi-card" data-kpi="medical-requests" title="Medical Requests">
+                      <div class="kpi-label">Medical Requests</div>
+                      <div class="kpi-value" data-value="2">0</div>
+                      <div class="kpi-sub">On-site responders · 4</div>
+                    </div>
+                    <div class="kpi-card" data-kpi="energy-usage" title="Energy Usage">
+                      <div class="kpi-label">Energy Usage</div>
+                      <div class="kpi-value" data-value="91">0%</div>
+                      <div class="kpi-sub">Stadium grid · realtime</div>
+                    </div>
+                    <div class="kpi-card" data-kpi="avg-queue" title="Average Queue Time">
+                      <div class="kpi-label">Average Queue</div>
+                      <div class="kpi-value" data-value="4">0 mins</div>
+                      <div class="kpi-sub">Concessions · average</div>
+                    </div>
+                  </div>
+
+                  <aside class="ai-overview-panel" role="region" aria-label="AI Overview Panel" tabindex="0">
+                    <div class="ai-panel-header">
+                      <div class="ai-brand">
+                        <div class="ai-avatar" aria-hidden="true"><i class="fas fa-robot"></i></div>
+                        <div>
+                          <div class="ai-title">AI Assistant</div>
+                          <div class="ai-status"><span class="kpi-live-dot" aria-hidden="true"></span><span class="ai-status-text">Models Active</span></div>
+                        </div>
+                      </div>
+                      <div class="ai-actions">
+                        <button class="btn-secondary" id="ai-open-assistant" aria-label="Open AI Assistant">Open</button>
+                      </div>
+                    </div>
+
+                    <div class="ai-insights" id="ai-insights" aria-live="polite">
+                      <div class="insight-item" data-confidence="0.87" tabindex="0">
+                        <div class="insight-text"><strong>Gate A congestion expected in 12 minutes.</strong></div>
+                        <div class="insight-meta"><span class="badge-confidence">87% · Prediction</span></div>
+                      </div>
+                      <div class="insight-item" data-confidence="0.92" tabindex="0">
+                        <div class="insight-text"><strong>Redirect 3,200 fans to Gate D to reduce ingress delays.</strong></div>
+                        <div class="insight-meta"><span class="badge-confidence">92% · Recommendation</span></div>
+                      </div>
+                      <div class="insight-item" data-confidence="0.76" tabindex="0">
+                        <div class="insight-text"><strong>Food court occupancy predicted to increase by 24% in 18 minutes.</strong></div>
+                        <div class="insight-meta"><span class="badge-confidence">76% · Forecast</span></div>
+                      </div>
+                      <div class="insight-item" data-confidence="0.81" tabindex="0">
+                        <div class="insight-text"><strong>Medical staff recommended near Section C (2 responders).</strong></div>
+                        <div class="insight-meta"><span class="badge-confidence">81% · Suggestion</span></div>
+                      </div>
+                    </div>
+
+                    <div class="ai-predictions">
+                      <div class="pred-row"><div>Smart Routing</div><div class="pred-value">Gate D priority · <span class="conf">92%</span></div></div>
+                      <div class="pred-row"><div>Parking Prediction</div><div class="pred-value">Lots 3/4 filling · <span class="conf">78%</span></div></div>
+                      <div class="pred-row"><div>Weather Intelligence</div><div class="pred-value">Clear • 22°C · <span class="conf">95%</span></div></div>
+                      <div class="pred-row"><div>Emergency Suggestion</div><div class="pred-value">Pre-position EMTs near West Lobby · <span class="conf">84%</span></div></div>
+                    </div>
+
+                    <div class="ai-footer">
+                      <button class="btn-primary" id="ai-action-navigate">Navigate</button>
+                      <button class="btn-secondary" id="ai-action-broadcast">Broadcast</button>
+                      <button class="btn-sos" id="ai-action-dispatch" aria-label="Dispatch Emergency">SOS</button>
+                    </div>
+                    <div class="ai-powered" style="margin-top:6px; font-size:0.72rem; color:var(--text-muted); text-align:right;">Powered by Google Gemini (Demo)</div>
+                  </aside>
+
+                </div>
+
+                <div class="landing-illustration" aria-hidden="true" style="padding:0; overflow:hidden; position:relative;">
+
+                  <!-- Floating prediction & insight widgets (lightweight, content-supportive) -->
+                  <div class="floating-widgets" aria-hidden="true">
+                    <div class="floating-widget fw1" role="note" aria-label="Prediction: Gate 4 congestion">
+                      <div class="fw-title">Gate 4</div>
+                      <div class="fw-body">Congestion expected in <strong>12 min</strong></div>
+                      <div class="fw-confidence">Confidence: <span>87%</span></div>
+                    </div>
+                    <div class="floating-widget fw2" role="note" aria-label="Parking prediction">
+                      <div class="fw-title">Parking</div>
+                      <div class="fw-body">Lots 3/4 <strong>78%</strong> full</div>
+                      <div class="fw-confidence">Est. availability: <span>120 spots</span></div>
+                    </div>
+                    <div class="floating-widget fw3" role="note" aria-label="Medical suggestion">
+                      <div class="fw-title">Medical</div>
+                      <div class="fw-body">Recommend 2 responders near <strong>Section C</strong></div>
+                      <div class="fw-confidence">Priority: <span>High</span></div>
+                    </div>
+                  </div>
+
+                  <!-- Decorative hero elements: floodlights, rotating football, particles, grass texture -->
+                  <div class="hero-decor" aria-hidden="true">
+                    <div class="floodlight flood-left" aria-hidden="true"></div>
+                    <div class="floodlight flood-right" aria-hidden="true"></div>
+
+                    <div class="football-3d" aria-hidden="true" role="img" aria-label="Decorative football">
+                      <!-- stylized geometric football using SVG for premium look -->
+                      <svg viewBox="0 0 120 120" width="120" height="120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <defs>
+                          <radialGradient id="ballGrad" cx="35%" cy="30%">
+                            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.98" />
+                            <stop offset="60%" stop-color="#F3F7FA" stop-opacity="0.95" />
+                            <stop offset="100%" stop-color="#E6EEF6" stop-opacity="0.9" />
+                          </radialGradient>
+                        </defs>
+                        <g class="ball-group" transform="translate(60,60)">
+                          <circle r="50" fill="url(#ballGrad)" stroke="rgba(10,20,30,0.06)" stroke-width="1" />
+                          <!-- subtle pentagon pattern (low contrast) -->
+                          <g fill="rgba(15,23,42,0.06)">
+                            <path d="M0,-30 L14,-10 L8,12 L-8,12 L-14,-10 Z" />
+                            <path d="M32,-4 L18,12 L22,34 L44,24 L40,2 Z" transform="rotate(40) translate(0,0)" />
+                          </g>
+                        </g>
+                      </svg>
+                    </div>
+
+                    <div class="ball-particles" aria-hidden="true">
+                      <span class="ball-particle p1"></span>
+                      <span class="ball-particle p2"></span>
+                      <span class="ball-particle p3"></span>
+                      <span class="ball-particle p4"></span>
+                    </div>
+
+                    <!-- subtle grass overlay at lower edge -->
+                    <div class="hero-grass" aria-hidden="true"></div>
+
+                    <!-- trajectory SVG (animated stroke) -->
+                    <svg class="trajectory" viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true">
+                      <path d="M10,100 C120,20 280,20 390,100" stroke="rgba(6,182,212,0.12)" stroke-width="2" fill="none" class="traj-path"/>
+                    </svg>
+
+                  </div>
+
+                  <img src="assets/landing_hero_stadium.jpg" alt="StadiumSense Smart Stadium at Night" loading="eager" style="width:100%; height:100%; object-fit:cover; border-radius:var(--radius-lg); display:block; transition: transform var(--transition-slow);">
+                </div>
+              </div>
+
+              <!-- Animated Statistics -->
+              <div class="landing-stats-row" aria-label="Tournament Metrics Preview">
+                <div class="stat-item">
+                  <div class="stat-number">99.8%</div>
+                  <div class="stat-label">System Uptime</div>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-number">&lt; 2 min</div>
+                  <div class="stat-label">Avg. Queue Detection</div>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-number">40%</div>
+                  <div class="stat-label">Concession Wait Reduction</div>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-number">28</div>
+                  <div class="stat-label">AI Translations Supported</div>
+                </div>
+              </div>
+
+              <!-- Feature Cards -->
+              <h2 style="margin-bottom:24px;">Core Capabilities</h2>
+              <div class="landing-features-grid">
+                <div class="feature-card" onclick="switchSimPage('fan-dashboard')">
+                  <div class="feature-icon-wrapper"><i class="fas fa-mobile-alt"></i></div>
+                  <h4>Dynamic Fan Experience</h4>
+                  <p>Smart tickets, crowd wait-time alerts, and personalized concession recommendations tailored to your location.</p>
+                </div>
+                <div class="feature-card" onclick="switchSimPage('ai-assistant')">
+                  <div class="feature-icon-wrapper"><i class="fas fa-comments"></i></div>
+                  <h4>AI Assistant Chatbot</h4>
+                  <p>Instant voice and text support with translation engines designed to help lost or confused fans in 28 languages.</p>
+                </div>
+                <div class="feature-card" onclick="switchSimPage('indoor-navigation')">
+                  <div class="feature-icon-wrapper"><i class="fas fa-map-marked-alt"></i></div>
+                  <h4>Precision Seat Finder</h4>
+                  <p>Indoor routing pathways directing fans straight to their exact seats and gates with accessible wheelchair toggles.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- SIM PAGE 2: FAN DASHBOARD -->
+            <div id="fan-dashboard" class="sim-page">
+              <div class="flex-row-space" style="margin-bottom:24px;">
+                <div>
+                  <h2 style="line-height:1.2;">Welcome back, Mateo!</h2>
+                  <p style="font-size:0.85rem; color:var(--text-secondary);">Your matchday schedule and tickets are ready.</p>
+                </div>
+                <div style="background:var(--bg-card); padding:8px 16px; border-radius:20px; border:var(--glass-border); font-size:0.8rem; font-weight:600;">
+                  🌤️ 22°C • Clear Sky
+                </div>
+              </div>
+
+              <div class="fan-grid">
+                <!-- Main details -->
+                <div style="display:flex; flex-direction:column; gap:24px;">
+                  
+                  <!-- Today's match ticket -->
+                  <div class="ticket-card">
+                    <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+                      <div>
+                        <span class="badge-hackathon" style="color:var(--color-secondary); background:rgba(255,255,255,0.1); border-color:transparent;">Group A Match</span>
+                        <h3 style="margin-top:8px;">BRAZIL vs GERMANY</h3>
+                        <p style="font-size:0.8rem; color:var(--text-muted);">Kickoff at 19:30 Local Time</p>
+                      </div>
+                      <div class="ticket-qr" aria-label="Digital Ticket QR Code">
+                        <i class="fas fa-qrcode" style="font-size:4.5rem; color:#0F172A;"></i>
+                      </div>
+                    </div>
+                    
+                    <div class="ticket-details">
+                      <div class="ticket-detail-item">
+                        <span>GATE</span>
+                        <strong>GATE D</strong>
+                      </div>
+                      <div class="ticket-detail-item">
+                        <span>SECTION</span>
+                        <strong>SEC 104</strong>
+                      </div>
+                      <div class="ticket-detail-item">
+                        <span>ROW</span>
+                        <strong>ROW G</strong>
+                      </div>
+                      <div class="ticket-detail-item">
+                        <span>SEAT</span>
+                        <strong>SEAT 14</strong>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Quick AI Suggestions banner -->
+                  <div class="study-card" style="padding:16px;">
+                    <div style="display:flex; gap:16px; align-items:center;">
+                      <div style="width:40px; height:40px; background:rgba(6,182,212,0.15); border-radius:50%; display:flex; align-items:center; justify-content:center; color:var(--color-secondary)">
+                        <i class="fas fa-wand-magic-sparkles"></i>
+                      </div>
+                      <div style="flex-grow:1;">
+                        <h5 style="font-size:0.9rem;">AI Smart Recommendation</h5>
+                        <p style="font-size:0.75rem; color:var(--text-secondary); margin-top:2px;">
+                          Food court lines at Level 1 are congested (15 min wait). Walk 2 min to Level 2 Concessions (2 min wait) for immediate service.
+                        </p>
+                      </div>
+                      <button class="btn-primary" style="padding: 6px 12px; font-size:0.75rem" onclick="switchSimPage('ai-assistant')">Navigate</button>
+                    </div>
+                  </div>
+
+                  <!-- Food recommendations -->
+                  <div>
+                    <h4 style="margin-bottom:12px;">Recommended Food Stands Nearby</h4>
+                    <div class="food-carousel">
+                      <div class="food-item" onclick="switchSimPage('ai-assistant')">
+                        <div class="food-icon">🍔</div>
+                        <h5>Burger Arena</h5>
+                        <span>2 min wait</span>
+                      </div>
+                      <div class="food-item" onclick="switchSimPage('ai-assistant')">
+                        <div class="food-icon">🍕</div>
+                        <h5>Express Pizza</h5>
+                        <span>5 min wait</span>
+                      </div>
+                      <div class="food-item" onclick="switchSimPage('ai-assistant')">
+                        <div class="food-icon">🥤</div>
+                        <h5>Hydration Hub</h5>
+                        <span>No line</span>
+                      </div>
+                      <div class="food-item" onclick="switchSimPage('ai-assistant')">
+                        <div class="food-icon">🥨</div>
+                        <h5>Pretzel Palace</h5>
+                        <span>3 min wait</span>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+
+                <!-- Sidebar column -->
+                <div style="display:flex; flex-direction:column; gap:24px;">
+                  
+                  <!-- Crowd status -->
+                  <div style="background:var(--bg-card); border:var(--glass-border); padding:20px; border-radius:12px;">
+                    <h4 style="margin-bottom:12px;">Stadium Crowd Density</h4>
+                    <div style="display:flex; flex-direction:column; gap:12px;">
+                      <div>
+                        <div class="flex-row-space" style="font-size:0.8rem; margin-bottom:4px;">
+                          <span>Gate D (Your Entrance)</span>
+                          <span class="text-green" style="font-weight:600;">Low Flow</span>
+                        </div>
+                        <div class="crowd-density-bar">
+                          <div class="crowd-density-fill" style="width:25%; background:var(--color-accent)"></div>
+                        </div>
+                      </div>
+                      <div>
+                        <div class="flex-row-space" style="font-size:0.8rem; margin-bottom:4px;">
+                          <span>Level 1 Concourse</span>
+                          <span class="text-red" style="font-weight:600;">Congested</span>
+                        </div>
+                        <div class="crowd-density-bar">
+                          <div class="crowd-density-fill" style="width:90%; background:var(--color-danger)"></div>
+                        </div>
+                      </div>
+                      <div>
+                        <div class="flex-row-space" style="font-size:0.8rem; margin-bottom:4px;">
+                          <span>West Promenade Walkway</span>
+                          <span class="text-amber" style="font-weight:600;">Moderate Flow</span>
+                        </div>
+                        <div class="crowd-density-bar">
+                          <div class="crowd-density-fill" style="width:60%; background:var(--color-alert)"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Navigation shortcuts -->
+                  <div style="background:var(--bg-card); border:var(--glass-border); padding:20px; border-radius:12px; display:flex; flex-direction:column; gap:12px;">
+                    <h4>Quick Navigation</h4>
+                    <button class="btn-secondary" style="justify-content:center;" onclick="switchSimPage('indoor-navigation')"><i class="fas fa-map-marker-alt text-cyan"></i> Find My Seat</button>
+                    <button class="btn-secondary" style="justify-content:center;" onclick="switchSimPage('indoor-navigation')"><i class="fas fa-first-aid text-red"></i> Find Medical Aid</button>
+                    <button class="btn-secondary" style="justify-content:center;" onclick="switchSimPage('indoor-navigation')"><i class="fas fa-restroom text-green"></i> Find Restrooms</button>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+            <!-- SIM PAGE 3: AI STADIUM ASSISTANT -->
+            <div id="ai-assistant" class="sim-page">
+              <div class="card-title-row">
+                <h2>StadiumSense AI Assistant</h2>
+                <div style="font-size:0.8rem; color:var(--text-muted); display:flex; align-items:center; gap:8px;">
+                  <span class="status-dot online"></span> AI Models Active
+                </div>
+              </div>
+
+              <div class="chat-container">
+                <!-- Chat History Window -->
+                <div id="chat-history" class="chat-history" aria-label="Conversation Log">
+                  <div class="chat-bubble ai">
+                    Hello! I am your StadiumSense AI Assistant. I have read your digital ticket details. You are entering through Gate D for Section 104. How can I help you navigate the stadium today?
+                  </div>
+                </div>
+
+                <!-- Suggested Quick Actions Prompts -->
+                <div class="suggested-prompts" aria-label="Suggested Questions">
+                  <button class="prompt-btn" aria-label="Ask where my gate is">Where is my gate?</button>
+                  <button class="prompt-btn" aria-label="Ask where my seat is">Where is my seat?</button>
+                  <button class="prompt-btn" aria-label="Ask about crowd congestion">What is the crowd density?</button>
+                  <button class="prompt-btn" aria-label="Ask for nearest medical location">Nearest medical assistance?</button>
+                </div>
+
+                <!-- Input area -->
+                <div class="chat-input-row">
+                  <button id="speech-btn" class="btn-icon" style="flex-shrink: 0;" title="Simulate Voice Input" aria-label="Simulate Voice Input">
+                    <i class="fas fa-microphone"></i>
+                  </button>
+                  <input id="chat-input" type="text" placeholder="Type or speak a request..." aria-label="Chat input field">
+                  <button id="chat-send-btn" class="btn-primary" style="flex-shrink: 0; padding:12px;" aria-label="Send message">
+                    <i class="fas fa-paper-plane"></i>
+                  </button>
+                </div>
+
+                <!-- Footer buttons / helper flags -->
+                <div class="chat-actions">
+                  <span>Translate response:</span>
+                  <button title="Original Language" aria-label="Original English language">EN</button>
+                  <button title="Translate to Spanish" aria-label="Translate to Spanish">ES</button>
+                  <button title="Translate to Arabic" aria-label="Translate to Arabic">AR</button>
+                  <button title="Translate to Portuguese" aria-label="Translate to Portuguese">PT</button>
+                  <span style="margin-left: auto;">Copy:</span>
+                  <button title="Copy last AI response to clipboard" aria-label="Copy last response to clipboard"><i class="fas fa-copy"></i> Copy</button>
+                  <button class="text-red" title="Report Emergency SOS" style="font-weight:700;" onclick="switchSimPage('emergency-center')"><i class="fas fa-shield-alt"></i> SOS</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Added extended sim pages: Ticket, Seat Finder, Parking, Food, Merch, Profile, Notifications, Login, Language, Sponsors, Featured, Schedule, Matches, Testimonials, Gallery, FAQ, Contact -->
+
+            <!-- SIM PAGE: DIGITAL TICKET -->
+            <div id="ticket-page" class="sim-page">
+              <div class="card-title-row">
+                <h2>Digital Ticket</h2>
+                <div style="color:var(--text-muted)">Secure mobile ticket with QR code</div>
+              </div>
+              <div class="ticket-card-large">
+                <div class="ticket-left">
+                  <h3>BRAZIL vs GERMANY</h3>
+                  <div class="ticket-meta">GATE D • SEC 104 • ROW G • SEAT 14</div>
+                  <div class="ticket-countdown">Kickoff in <strong id="match-countdown">3h 12m</strong></div>
+                  <div class="ticket-qr-large"><i class="fas fa-qrcode" style="font-size:6rem;color:var(--color-primary);"></i></div>
+                </div>
+                <div class="ticket-right">
+                  <img src="assets/landing_hero_stadium.jpg" alt="Stadium" style="width:100%; height:100%; object-fit:cover; border-radius:12px;">
+                </div>
+              </div>
+            </div>
+
+            <!-- SIM PAGE: SEAT FINDER -->
+            <div id="seat-finder" class="sim-page">
+              <div class="card-title-row">
+                <h2>Seat Finder</h2>
+                <div style="color:var(--text-muted)">Locate seats and accessible routes</div>
+              </div>
+              <div class="seat-finder-grid">
+                <div class="map-col">
+                  <img src="assets/stadium_isometric_map.jpg" alt="Stadium map" style="width:100%; border-radius:12px; box-shadow:var(--shadow-md);">
+                </div>
+                <div class="controls-col">
+                  <label for="seat-search">Search seat or gate</label>
+                  <input id="seat-search" type="text" placeholder="Enter seat number, e.g., 104" />
+                  <button class="btn-primary" id="find-seat-btn">Find Seat</button>
+                  <div id="seat-result" style="margin-top:12px;color:var(--text-secondary)">No route selected</div>
+                  <div style="margin-top:16px;">
+                    <h4>Quick Links</h4>
+                    <button class="btn-secondary" onclick="switchSimPage('indoor-navigation')">Indoor Map</button>
+                    <button class="btn-secondary" onclick="switchSimPage('fan-dashboard')">My Ticket</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- SIM PAGE: PARKING BOOKING -->
+            <div id="parking-booking" class="sim-page">
+              <div class="card-title-row">
+                <h2>Parking Booking</h2>
+                <div style="color:var(--text-muted)">Reserve a spot near your gate</div>
+              </div>
+              <div class="parking-grid">
+                <div class="parking-slot">
+                  <h4>Lot 3</h4>
+                  <div>Available: <strong>120</strong></div>
+                  <div>Distance: 6 min</div>
+                  <button class="btn-primary">Book</button>
+                </div>
+                <div class="parking-slot">
+                  <h4>Lot 4</h4>
+                  <div>Available: <strong>34</strong></div>
+                  <div>Distance: 9 min</div>
+                  <button class="btn-primary">Book</button>
+                </div>
+                <div class="parking-slot">
+                  <h4>VIP Lot</h4>
+                  <div>Available: <strong>6</strong></div>
+                  <div>Distance: 2 min</div>
+                  <button class="btn-primary">Book</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- SIM PAGE: FOOD ORDERING -->
+            <div id="food-ordering" class="sim-page">
+              <div class="card-title-row">
+                <h2>Food Ordering</h2>
+                <div style="color:var(--text-muted)">Order and pick up at express counters</div>
+              </div>
+              <div class="food-grid">
+                <div class="food-card">
+                  <img src="assets/images/player-action.svg" alt="Vendor" />
+                  <h4>Burger Arena</h4>
+                  <div>Wait: 2 min</div>
+                  <button class="btn-primary add-to-cart">Add</button>
+                </div>
+                <div class="food-card">
+                  <img src="assets/images/player-action.svg" alt="Vendor" />
+                  <h4>Express Pizza</h4>
+                  <div>Wait: 5 min</div>
+                  <button class="btn-primary add-to-cart">Add</button>
+                </div>
+                <div class="food-card">
+                  <img src="assets/images/player-action.svg" alt="Vendor" />
+                  <h4>Hydration Hub</h4>
+                  <div>Wait: No line</div>
+                  <button class="btn-primary add-to-cart">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- SIM PAGE: MERCH STORE -->
+            <div id="merch-store" class="sim-page">
+              <div class="card-title-row">
+                <h2>Merchandise Store</h2>
+                <div style="color:var(--text-muted)">Official jerseys and fan gear</div>
+              </div>
+              <div class="store-grid">
+                <div class="product-card">
+                  <img src="assets/images/player-action.svg" alt="Jersey" />
+                  <h4>Home Jersey</h4>
+                  <div class="price">$89</div>
+                  <button class="btn-primary">Buy</button>
+                </div>
+                <div class="product-card">
+                  <img src="assets/images/player-action.svg" alt="Ball" />
+                  <h4>Official Match Ball</h4>
+                  <div class="price">$59</div>
+                  <button class="btn-primary">Buy</button>
+                </div>
+                <div class="product-card">
+                  <img src="assets/images/player-action.svg" alt="Cap" />
+                  <h4>Fan Cap</h4>
+                  <div class="price">$29</div>
+                  <button class="btn-primary">Buy</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- SIM PAGE: USER PROFILE -->
+            <div id="user-profile" class="sim-page">
+              <div class="card-title-row">
+                <h2>Your Profile</h2>
+                <div style="color:var(--text-muted)">Manage preferences, tickets, and account</div>
+              </div>
+              <div class="profile-grid">
+                <div class="profile-card">
+                  <div class="avatar">U</div>
+                  <h3>Mateo Silva</h3>
+                  <div>Email: mateo@example.com</div>
+                  <div>Favorite Team: Brazil</div>
+                  <button class="btn-secondary">Edit Profile</button>
+                </div>
+                <div class="profile-card">
+                  <h4>Preferences</h4>
+                  <div>Language: English</div>
+                  <div>Notifications: Enabled</div>
+                  <button class="btn-secondary">Manage</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- SIM PAGE: NOTIFICATIONS -->
+            <div id="notifications" class="sim-page">
+              <div class="card-title-row">
+                <h2>Notifications</h2>
+                <div style="color:var(--text-muted)">Live alerts and messages</div>
+              </div>
+              <div class="notifications-list">
+                <div class="notif-item">Gate A congestion expected in 12 minutes. <span class="badge-confidence">87% confidence</span></div>
+                <div class="notif-item">Parking Lot 4 filling up — consider Lot 6. <span class="badge-confidence">78% confidence</span></div>
+                <div class="notif-item">Medical responders dispatched to Section C. <span class="badge-confidence">High</span></div>
+              </div>
+            </div>
+
+            <!-- SIM PAGE: LOGIN / SIGNUP -->
+            <div id="login-screen" class="sim-page">
+              <div class="auth-page">
+                <div class="auth-card">
+                  <h2>Welcome to StadiumSense</h2>
+                  <p>Sign in to manage tickets, orders, and access Matchday mode.</p>
+                  <button class="btn-primary" id="google-signin"><i class="fab fa-google"></i> Sign in with Google</button>
+                  <div class="or-sep">Or</div>
+                  <input type="email" id="login-email" placeholder="Email" />
+                  <input type="password" id="login-pass" placeholder="Password" />
+                  <div style="display:flex; gap:8px; margin-top:8px;"><button class="btn-primary" id="login-btn">Sign In</button><button class="btn-secondary" onclick="switchSimPage('ticket-page')">Continue as Guest</button></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- SIM PAGE: LANGUAGE SELECTION -->
+            <div id="language-selection" class="sim-page">
+              <div class="lang-select">
+                <h2>Select Language</h2>
+                <input id="lang-search" type="search" placeholder="Search languages" />
+                <div class="lang-list">
+                  <button class="lang-item">🇺🇸 English</button>
+                  <button class="lang-item">🇮🇳 हिन्दी</button>
+                  <button class="lang-item">🇮🇳 తెలుగు</button>
+                  <button class="lang-item">🇪🇸 Español</button>
+                  <button class="lang-item">🇫🇷 Français</button>
+                  <button class="lang-item">🇸🇦 العربية</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- SIM PAGE: Sponsors -->
+            <div id="sponsors" class="sim-page">
+              <h2>Our Partners</h2>
+              <div class="sponsors-grid">
+                <img src="assets/images/sponsor-placeholder.svg" alt="Sponsor 1" />
+                <img src="assets/images/sponsor-placeholder.svg" alt="Sponsor 2" />
+                <img src="assets/images/sponsor-placeholder.svg" alt="Sponsor 3" />
+                <img src="assets/images/sponsor-placeholder.svg" alt="Sponsor 4" />
+              </div>
+            </div>
+
+            <!-- SIM PAGE: Featured Stadiums -->
+            <div id="featured-stadiums" class="sim-page">
+              <h2>Featured Stadiums</h2>
+              <div class="stadiums-grid">
+                <div class="stadium-card"><img src="assets/landing_hero_stadium.jpg" alt="Stadium"><h4>National Arena</h4></div>
+                <div class="stadium-card"><img src="assets/stadium_isometric_map.jpg" alt="Stadium"><h4>Coastal Stadium</h4></div>
+                <div class="stadium-card"><img src="assets/landing_hero_stadium.jpg" alt="Stadium"><h4>Metropolitan Ground</h4></div>
+              </div>
+            </div>
+
+            <!-- SIM PAGE: Tournament Schedule -->
+            <div id="tournament-schedule" class="sim-page">
+              <h2>Tournament Schedule</h2>
+              <div class="schedule-list">
+                <div class="schedule-item"><strong>BRA vs GER</strong> • 19:30 • Sep 21</div>
+                <div class="schedule-item"><strong>FRA vs ARG</strong> • 21:30 • Sep 22</div>
+                <div class="schedule-item"><strong>ENG vs ESP</strong> • 17:00 • Sep 23</div>
+              </div>
+            </div>
+
+            <!-- SIM PAGE: Upcoming Matches -->
+            <div id="upcoming-matches" class="sim-page">
+              <h2>Upcoming Matches</h2>
+              <div class="matches-grid">
+                <div class="match-card"><img src="assets/landing_hero_stadium.jpg" alt="Match"><div>Brazil vs Germany • Sep 21</div></div>
+                <div class="match-card"><img src="assets/landing_hero_stadium.jpg" alt="Match"><div>France vs Argentina • Sep 22</div></div>
+              </div>
+            </div>
+
+            <!-- SIM PAGE: Testimonials -->
+            <div id="testimonials" class="sim-page">
+              <h2>Fan Testimonials</h2>
+              <div class="testimonials-grid">
+                <div class="testimonial-card"><img src="assets/images/crowd.svg" alt="Fan"><p>“Best matchday experience ever — smooth entry and delicious food.”</p><strong>Mateo Silva</strong></div>
+                <div class="testimonial-card"><img src="assets/images/crowd.svg" alt="Fan"><p>“AI routing saved us from a huge queue!”</p><strong>Sarah J.</strong></div>
+              </div>
+            </div>
+
+            <!-- SIM PAGE: Gallery -->
+            <div id="gallery" class="sim-page">
+              <h2>Gallery</h2>
+              <div class="gallery-grid">
+                <img src="assets/landing_hero_stadium.jpg" alt="Gallery" />
+                <img src="assets/landing_hero_stadium.jpg" alt="Gallery" />
+                <img src="assets/landing_hero_stadium.jpg" alt="Gallery" />
+              </div>
+            </div>
+
+            <!-- SIM PAGE: FAQ -->
+            <div id="faq" class="sim-page">
+              <h2>Frequently Asked Questions</h2>
+              <div class="faq-list">
+                <div class="faq-item"><h4>How do I get my ticket?</h4><p>Tickets are available in the Digital Ticket section.</p></div>
+                <div class="faq-item"><h4>How do I book parking?</h4><p>Go to Parking Booking and reserve a spot.</p></div>
+              </div>
+            </div>
+
+            <!-- SIM PAGE: Contact -->
+            <div id="contact" class="sim-page">
+              <h2>Contact</h2>
+              <div class="contact-card">
+                <p>Email: support@stadiumsense.ai</p>
+                <p>Phone: +1 800 555 0199</p>
+                <div style="margin-top:12px;"><input type="text" placeholder="Your message..."><button class="btn-primary">Send</button></div>
+              </div>
+            </div>
+
+            <!-- SIM PAGE 4: INDOOR NAVIGATION -->
+            <div id="indoor-navigation" class="sim-page">
+              <div class="card-title-row">
+                <h2>Indoor Navigation Portal</h2>
+                <div style="font-size:0.8rem;">Accessible pathways active ♿</div>
+              </div>
+
+              <div class="flex-row-space" style="margin-bottom:12px; gap:8px;">
+                <div style="font-size:0.8rem; color:var(--text-secondary); font-weight:600;">Seating & Gate Maps:</div>
+                <div class="view-tabs" style="padding:2px;">
+                  <button class="view-tab active" id="btn-map-vector" style="font-size:0.75rem; padding: 4px 10px;" aria-label="Show Vector SVG map">Vector Outline</button>
+                  <button class="view-tab" id="btn-map-3d" style="font-size:0.75rem; padding: 4px 10px;" aria-label="Show 3D Digital Blueprint">3D Blueprint</button>
+                </div>
+              </div>
+
+              <div class="nav-grid">
+                <!-- Interactive Map Frame -->
+                <div class="stadium-map-wrapper" aria-label="Indoor Map View">
+                  <div class="map-legend" id="vector-map-legend">
+                    <div class="legend-item">
+                      <div class="legend-color" style="background:var(--color-secondary)"></div>
+                      <span>Your Path</span>
+                    </div>
+                    <div class="legend-item">
+                      <div class="legend-color" style="background:var(--color-accent)"></div>
+                      <span>Your Seat</span>
+                    </div>
+                    <div class="legend-item">
+                      <div class="legend-color" style="background:var(--text-muted)"></div>
+                      <span>Current Position</span>
+                    </div>
+                  </div>
+
+                  <!-- Dynamic SVG Map Container -->
+                  <div class="map-svg-container" id="map-vector-view" style="width:100%; height:100%;">
+                    <svg viewBox="0 0 500 500" width="100%" height="100%" style="background:var(--bg-sidebar); border-radius:12px;">
+                      <!-- Stadium perimeter -->
+                      <ellipse cx="250" cy="250" rx="200" ry="160" fill="none" stroke="var(--border-color)" stroke-width="4"></ellipse>
+                      <ellipse cx="250" cy="250" rx="140" ry="100" fill="none" stroke="var(--border-color)" stroke-dasharray="4, 4"></ellipse>
+                      
+                      <!-- Soccer pitch -->
+                      <rect x="180" y="200" width="140" height="100" fill="rgba(16, 185, 129, 0.1)" stroke="var(--color-accent)" stroke-width="2"></rect>
+                      <line x1="250" y1="200" x2="250" y2="300" stroke="var(--color-accent)"></line>
+                      <circle cx="250" cy="250" r="25" fill="none" stroke="var(--color-accent)"></circle>
+                      
+                      <!-- Seating Sections Labels -->
+                      <text x="250" y="70" fill="var(--text-muted)" font-size="12" text-anchor="middle" font-weight="700">SEC 101 (North)</text>
+                      <text x="250" y="440" fill="var(--text-muted)" font-size="12" text-anchor="middle" font-weight="700">SEC 103 (South)</text>
+                      <text x="50" y="255" fill="var(--text-muted)" font-size="12" text-anchor="middle" font-weight="700">SEC 102 (West)</text>
+                      <text x="450" y="255" fill="var(--text-muted)" font-size="12" text-anchor="middle" font-weight="700">SEC 104 (East)</text>
+
+                      <!-- Path rendering (Interactive via JS search) -->
+                      <path id="nav-path-outline" d="" fill="none" stroke="var(--color-secondary)" stroke-width="3"></path>
+
+                      <!-- Blinking user position dot -->
+                      <circle cx="250" cy="250" r="6" fill="var(--color-secondary)"></circle>
+                      <circle cx="250" cy="250" r="12" fill="none" stroke="var(--color-secondary)" stroke-width="2">
+                        <animate attributeName="r" values="6;16;6" dur="2s" repeatCount="indefinite" />
+                        <animate attributeName="opacity" values="1;0;1" dur="2s" repeatCount="indefinite" />
+                      </circle>
+                      
+                      <!-- Dynamic pins -->
+                      <circle id="map-target-pin" cx="0" cy="0" r="6" fill="var(--color-accent)" style="display:none;"></circle>
+                    </svg>
+                  </div>
+
+                  <!-- 3D Map View Container -->
+                  <div class="map-3d-container" id="map-3d-view" style="display:none; width:100%; height:100%;">
+                    <img src="assets/stadium_isometric_map.jpg" alt="Interactive 3D Seating Blueprint" style="width:100%; height:100%; object-fit:contain; border-radius:var(--radius-md);">
+                  </div>
+
+                  <!-- Zoom controls inside simulator -->
+                  <div class="map-zoom-controls">
+                    <button id="map-zoom-in" class="btn-icon" style="width:32px; height:32px;" title="Zoom In" aria-label="Zoom in map"><i class="fas fa-plus"></i></button>
+                    <button id="map-zoom-out" class="btn-icon" style="width:32px; height:32px;" title="Zoom Out" aria-label="Zoom out map"><i class="fas fa-minus"></i></button>
+                  </div>
+                </div>
+
+                <!-- Direction selector and navigation status -->
+                <div style="background:var(--bg-card); border:var(--glass-border); padding:20px; border-radius:12px; display:flex; flex-direction:column; justify-content:space-between;">
+                  <div>
+                    <h4 style="margin-bottom:12px;">Dynamic Seat/Gate Search</h4>
+                    <p style="font-size:0.8rem; color:var(--text-secondary); margin-bottom:16px;">Search a location inside the stadium to draw a visual path overlay.</p>
+                    
+                    <div style="display:flex; flex-direction:column; gap:12px;">
+                      <div>
+                        <label style="font-size:0.75rem; font-weight:700; display:block; margin-bottom:4px;">Starting Point</label>
+                        <input type="text" value="Current GPS Coordinates" disabled style="opacity:0.7;">
+                      </div>
+                      <div>
+                        <label style="font-size:0.75rem; font-weight:700; display:block; margin-bottom:4px;">Destination Section/Gate</label>
+                        <div style="display:flex; gap:8px;">
+                          <input id="map-search-input" type="text" placeholder="e.g. Seat 104, Gate D..." aria-label="Search destination">
+                          <button id="map-search-btn" class="btn-primary" style="padding:10px;" aria-label="Search"><i class="fas fa-search"></i></button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Route description container -->
+                  <div id="nav-route-detail" style="margin-top:20px;">
+                    <div style="font-size:0.8rem; color:var(--text-muted); text-align:center; padding:16px; border: 1px dashed var(--border-color); border-radius:8px;">
+                      Search "Seat 104" or "Gate D" to activate route navigation details.
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+            <!-- SIM PAGE 5: CROWD INTELLIGENCE -->
+            <div id="crowd-intelligence" class="sim-page">
+              <div class="card-title-row">
+                <h2>Live Crowd Intelligence Deck</h2>
+                <div style="font-size:0.8rem; display:flex; gap:12px; align-items:center;">
+                  <span class="status-dot online"></span> Live CCTV Feed active
+                  <span class="status-dot busy" style="margin-left:8px;"></span> AI Density Predictive Model
+                </div>
+              </div>
+
+              <div class="flex-row-space" style="margin-bottom:12px; gap:8px;">
+                <div style="font-size:0.8rem; color:var(--text-secondary); font-weight:600;">Display View:</div>
+                <div class="view-tabs" style="padding:2px;">
+                  <button class="view-tab active" id="btn-crowd-radar" style="font-size:0.75rem; padding: 4px 10px;" aria-label="Show Radar Simulation">Simulated Radar</button>
+                  <button class="view-tab" id="btn-crowd-metrics" style="font-size:0.75rem; padding: 4px 10px;" aria-label="Show High-Fidelity Ops Dashboard">Ops Dashboard</button>
+                </div>
+              </div>
+
+              <div class="nav-grid">
+                <!-- Heatmap SVG Frame -->
+                <div class="stadium-map-wrapper" style="min-height:380px;">
+                  <div class="map-legend" id="crowd-map-legend" style="z-index:2;">
+                    <div class="legend-item">
+                      <div class="legend-color" style="background:var(--color-danger)"></div>
+                      <span>Critical (High)</span>
+                    </div>
+                    <div class="legend-item">
+                      <div class="legend-color" style="background:var(--color-alert)"></div>
+                      <span>Warning (Medium)</span>
+                    </div>
+                    <div class="legend-item">
+                      <div class="legend-color" style="background:var(--color-accent)"></div>
+                      <span>Normal (Low)</span>
+                    </div>
+                  </div>
+
+                  <div class="map-svg-container" id="crowd-radar-view" style="width:100%; height:100%;">
+                    <svg viewBox="0 0 500 500" width="100%" height="100%" style="background:var(--bg-sidebar); border-radius:12px;">
+                      <!-- Outer outline -->
+                      <ellipse cx="250" cy="250" rx="200" ry="160" fill="none" stroke="var(--border-color)" stroke-width="4"></ellipse>
+                      
+                      <!-- Simulated Heatmap blobs -->
+                      <!-- Gate A blob (Hot) -->
+                      <circle class="heatmap-circle" cx="120" cy="180" r="50" fill="var(--color-danger)" opacity="0.6" class="heatmap-svg"></circle>
+                      <!-- Gate D blob (Green) -->
+                      <circle class="heatmap-circle" cx="380" cy="180" r="20" fill="var(--color-accent)" opacity="0.5" class="heatmap-svg"></circle>
+                      <!-- Level 1 Promenade corridor (Amber) -->
+                      <circle class="heatmap-circle" cx="250" cy="90" r="40" fill="var(--color-alert)" opacity="0.5" class="heatmap-svg"></circle>
+                      <circle class="heatmap-circle" cx="250" cy="410" r="30" fill="var(--color-accent)" opacity="0.4" class="heatmap-svg"></circle>
+
+                      <text x="120" y="180" fill="white" font-size="10" text-anchor="middle" font-weight="800">Gate A (Heavy)</text>
+                      <text x="380" y="180" fill="white" font-size="10" text-anchor="middle" font-weight="800">Gate D (Low)</text>
+                    </svg>
+                  </div>
+
+                  <div id="crowd-metrics-view" style="display:none; width:100%; height:100%;">
+                    <img src="assets/crowd_heatmap_dashboard.jpg" alt="High-fidelity Crowd Metrics Console" style="width:100%; height:100%; object-fit:contain; border-radius:var(--radius-md);">
+                  </div>
+                </div>
+
+                <!-- Crowd Data Details -->
+                <div style="display:flex; flex-direction:column; gap:16px;">
+                  
+                  <!-- Density prediction -->
+                  <div style="background:var(--bg-card); border:var(--glass-border); padding:16px; border-radius:12px;">
+                    <h5>Congestion Prediction</h5>
+                    <p style="font-size:0.75rem; color:var(--text-secondary); margin-top:2px;">AI modeling predicts peak entry flows within the next 45 minutes.</p>
+                    
+                    <div style="display:flex; flex-direction:column; gap:8px; margin-top:12px;">
+                      <div class="flex-row-space" style="font-size:0.8rem;">
+                        <span>Gate A (North Entry)</span>
+                        <span class="text-red" style="font-weight:600;">Congested (20m wait)</span>
+                      </div>
+                      <div class="flex-row-space" style="font-size:0.8rem;">
+                        <span>Gate D (East Entry)</span>
+                        <span class="text-green" style="font-weight:600;">Clear (&lt; 2m wait)</span>
+                      </div>
+                      <div class="flex-row-space" style="font-size:0.8rem;">
+                        <span>Gate F (South Entry)</span>
+                        <span class="text-amber" style="font-weight:600;">Moderate (7m wait)</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Recommendation action card -->
+                  <div style="background:var(--bg-card); border:var(--glass-border); padding:16px; border-radius:12px; border-left: 4px solid var(--color-alert)">
+                    <h5>AI Operational Recommendation</h5>
+                    <p style="font-size:0.75rem; color:var(--text-secondary); margin-top:4px;">
+                      We recommend rerouting fans arriving by transit towards Gate D. Broadcast translation messages via public digital billboard boards instantly.
+                    </p>
+                    <div style="display:flex; gap:8px; margin-top:12px;">
+                      <button class="btn-primary" style="font-size:0.75rem; padding: 6px 12px;" onclick="alert('Rerouting broadcast message sent!')">Broadcast Alert</button>
+                      <button class="btn-secondary" style="font-size:0.75rem; padding: 6px 12px;">Ignore</button>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+            <!-- SIM PAGE 6: EMERGENCY CENTER -->
+            <div id="emergency-center" class="sim-page">
+              <!-- Evacuation Protocol Active Banner -->
+              <div class="emergency-alert-banner" role="alert">
+                <i class="fas fa-exclamation-triangle" style="font-size:1.8rem;"></i>
+                <div>
+                  <h4 style="color:white; margin:0;">CRITICAL ALARM MODE: SECTOR 102 DISPATCH</h4>
+                  <p style="font-size:0.75rem; color:rgba(255,255,255,0.9); margin-top:2px;">Safe evacuation paths and SOS indicators have been synchronized across all visitor dashboards.</p>
+                </div>
+              </div>
+
+              <div class="emergency-grid">
+                
+                <!-- SOS Activator Widget -->
+                <div class="sos-trigger-card">
+                  <h4>Activate Evacuation Warning</h4>
+                  <p style="font-size:0.8rem; color:var(--text-secondary); margin-top:4px;">Forces all connected fan applications into evacuation direction mode.</p>
+                  
+                  <div>
+                    <button id="sos-btn" class="btn-sos" aria-label="Activate SOS Emergency Protocol">SOS</button>
+                  </div>
+                  <span style="font-size:0.7rem; color:var(--text-muted); display:block;">Click to simulate emergency dashboard lock screen overlay.</span>
+                </div>
+
+                <!-- Emergency instructions list -->
+                <div style="background:var(--bg-card); border:var(--glass-border); padding:24px; border-radius:12px;">
+                  <h4 style="margin-bottom:12px;">Safe Exits & Evacuation Routing</h4>
+                  <div style="display:flex; flex-direction:column; gap:12px; font-size:0.85rem;">
+                    <div style="display:flex; align-items:center; gap:8px;">
+                      <i class="fas fa-check-circle text-green"></i>
+                      <span><strong>East Corridor (Gate D):</strong> Fully open and clear of obstruction. Route recommended.</span>
+                    </div>
+                    <div style="display:flex; align-items:center; gap:8px;">
+                      <i class="fas fa-check-circle text-green"></i>
+                      <span><strong>South Corridor (Gate F):</strong> Clear. Safe route to North transit terminal.</span>
+                    </div>
+                    <div style="display:flex; align-items:center; gap:8px;">
+                      <i class="fas fa-times-circle text-red"></i>
+                      <span><strong>North Corridor Corridor:</strong> Heavy congestion. DO NOT direct fans to Gate A.</span>
+                    </div>
+                    <div style="display:flex; align-items:center; gap:8px;">
+                      <i class="fas fa-ambulance text-red"></i>
+                      <span><strong>Medical Station 2 (West Lobby):</strong> Active triage. Emergency crews on site.</span>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- SIM PAGE 7: ORGANIZER DASHBOARD -->
+            <div id="organizer-dashboard" class="sim-page">
+              <div class="card-title-row">
+                <h2>Tournament Operations Hub</h2>
+                <button id="run-ai-ops-report" class="btn-primary" aria-label="Generate AI Operations Report"><i class="fas fa-chart-line"></i> Generate AI Operations Report</button>
+              </div>
+
+              <!-- Quick summary numbers -->
+              <div class="grid-cols-4" style="margin-bottom:24px;">
+                <div class="study-card" style="padding:16px;">
+                  <span style="font-size:0.7rem; color:var(--text-muted); font-weight:700; text-transform:uppercase;">Incidents</span>
+                  <div style="font-size:1.8rem; font-weight:800; color:var(--color-danger)">2 Active</div>
+                </div>
+                <div class="study-card" style="padding:16px;">
+                  <span style="font-size:0.7rem; color:var(--text-muted); font-weight:700; text-transform:uppercase;">Staff Volunteers</span>
+                  <div style="font-size:1.8rem; font-weight:800; color:var(--color-accent)">420 Dispatch</div>
+                </div>
+                <div class="study-card" style="padding:16px;">
+                  <span style="font-size:0.7rem; color:var(--text-muted); font-weight:700; text-transform:uppercase;">Parking Occupancy</span>
+                  <div style="font-size:1.8rem; font-weight:800; color:var(--color-alert)">85% Capacity</div>
+                </div>
+                <div class="study-card" style="padding:16px;">
+                  <span style="font-size:0.7rem; color:var(--text-muted); font-weight:700; text-transform:uppercase;">System Health</span>
+                  <div style="font-size:1.8rem; font-weight:800; color:var(--color-secondary)">100% Secure</div>
+                </div>
+              </div>
+
+              <div class="nav-grid">
+                
+                <!-- Operations incidents list -->
+                <div style="background:var(--bg-card); border:var(--glass-border); padding:20px; border-radius:12px;">
+                  <h4 style="margin-bottom:12px;">Incident & Alert Feed</h4>
+                  
+                  <div style="display:flex; flex-direction:column; gap:12px;">
+                    <div style="border-bottom:1px solid var(--border-color); padding-bottom:8px;">
+                      <div class="flex-row-space" style="margin-bottom:4px;">
+                        <span class="incident-badge critical">Critical Emergency</span>
+                        <span style="font-size:0.7rem; color:var(--text-muted);">19:12:05</span>
+                      </div>
+                      <p style="font-size:0.8rem; font-weight:700;">Congestion Bottleneck Corridor Sector 102</p>
+                      <p style="font-size:0.75rem; color:var(--text-secondary); margin-top:2px;">Crowd volumes exceeded design thresholds. Security dispatched.</p>
+                    </div>
+
+                    <div style="border-bottom:1px solid var(--border-color); padding-bottom:8px;">
+                      <div class="flex-row-space" style="margin-bottom:4px;">
+                        <span class="incident-badge warning">Operational Warning</span>
+                        <span style="font-size:0.7rem; color:var(--text-muted);">19:05:40</span>
+                      </div>
+                      <p style="font-size:0.8rem; font-weight:700;">Cleanliness Stand 4 concession spill</p>
+                      <p style="font-size:0.75rem; color:var(--text-secondary); margin-top:2px;">Cleaning staff yukon-1 notified for sanitation dispatch.</p>
+                    </div>
+
+                    <div>
+                      <div class="flex-row-space" style="margin-bottom:4px;">
+                        <span class="incident-badge info">Info Alert</span>
+                        <span style="font-size:0.7rem; color:var(--text-muted);">18:50:22</span>
+                      </div>
+                      <p style="font-size:0.8rem; font-weight:700;">Inventory Food Hub Level 1 Low Stock</p>
+                      <p style="font-size:0.75rem; color:var(--text-secondary); margin-top:2px;">Hot dog buns supply below 15%. Restock shipment underway.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Staff & volunteer lists -->
+                <div style="background:var(--bg-card); border:var(--glass-border); padding:20px; border-radius:12px; display:flex; flex-direction:column; justify-content:space-between;">
+                  <div>
+                    <h4 style="margin-bottom:12px;">Volunteer & Staff Status</h4>
+                    <div class="volunteers-list" aria-label="Staffing list">
+                      <div class="volunteer-row">
+                        <div style="display:flex; align-items:center; gap:8px;">
+                          <span class="status-dot online"></span>
+                          <span style="font-size:0.8rem; font-weight:700;">Sarah Miller (Security Zone 2)</span>
+                        </div>
+                        <span style="font-size:0.7rem; color:var(--text-muted);">Standby</span>
+                      </div>
+                      <div class="volunteer-row">
+                        <div style="display:flex; align-items:center; gap:8px;">
+                          <span class="status-dot busy"></span>
+                          <span style="font-size:0.8rem; font-weight:700;">Hiroshi Sato (Translator Hub)</span>
+                        </div>
+                        <span style="font-size:0.7rem; color:var(--text-muted);">Busy (Translating)</span>
+                      </div>
+                      <div class="volunteer-row">
+                        <div style="display:flex; align-items:center; gap:8px;">
+                          <span class="status-dot offline"></span>
+                          <span style="font-size:0.8rem; font-weight:700;">Yuki Tanaka (Gate D Liaison)</span>
+                        </div>
+                        <span style="font-size:0.7rem; color:var(--text-muted);">Off Duty</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div style="margin-top:16px;">
+                    <button class="btn-secondary" style="width:100%; justify-content:center;" onclick="alert('Staff alert broadcasted!')"><i class="fas fa-bullhorn text-cyan"></i> Alert All Volunteers</button>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- SIM PAGE 8: ANALYTICS DASHBOARD -->
+            <div id="analytics-dashboard" class="sim-page">
+              <div class="card-title-row">
+                <h2>Tournament Analytics Suite</h2>
+                <div style="display:flex; gap:8px;">
+                  <button class="btn-secondary" onclick="alert('Operational reports exported successfully!')"><i class="fas fa-file-export"></i> Export PDF</button>
+                  <button class="btn-secondary" onclick="alert('CSV spreadsheet downloads initialized!')"><i class="fas fa-file-csv"></i> Export CSV</button>
+                </div>
+              </div>
+
+              <div class="nav-grid" style="margin-bottom:24px;">
+                <!-- Peak Traffic Hours Graph -->
+                <div style="background:var(--bg-card); border:var(--glass-border); padding:20px; border-radius:12px;">
+                  <h4 style="margin-bottom:12px;">Peak Traffic Entry Hours</h4>
+                  
+                  <div style="height:220px; display:flex; align-items:flex-end; justify-content:space-between; padding-top:20px; border-bottom:1px solid var(--border-color); border-left:1px solid var(--border-color); padding-left:12px;">
+                    <!-- Bar 1 -->
+                    <div style="display:flex; flex-direction:column; align-items:center; width:12%">
+                      <div style="background:var(--color-secondary); width:100%; height:30px; border-top-left-radius:4px; border-top-right-radius:4px;"></div>
+                      <span style="font-size:0.7rem; color:var(--text-muted); margin-top:8px;">16:00</span>
+                    </div>
+                    <!-- Bar 2 -->
+                    <div style="display:flex; flex-direction:column; align-items:center; width:12%">
+                      <div style="background:var(--color-secondary); width:100%; height:80px; border-top-left-radius:4px; border-top-right-radius:4px;"></div>
+                      <span style="font-size:0.7rem; color:var(--text-muted); margin-top:8px;">17:00</span>
+                    </div>
+                    <!-- Bar 3 -->
+                    <div style="display:flex; flex-direction:column; align-items:center; width:12%">
+                      <div style="background:var(--color-secondary); width:100%; height:160px; border-top-left-radius:4px; border-top-right-radius:4px;"></div>
+                      <span style="font-size:0.7rem; color:var(--text-muted); margin-top:8px;">18:00</span>
+                    </div>
+                    <!-- Bar 4 (Peak) -->
+                    <div style="display:flex; flex-direction:column; align-items:center; width:12%">
+                      <div style="background:var(--color-danger); width:100%; height:200px; border-top-left-radius:4px; border-top-right-radius:4px;"></div>
+                      <span style="font-size:0.7rem; color:var(--text-muted); margin-top:8px;">19:00</span>
+                    </div>
+                    <!-- Bar 5 -->
+                    <div style="display:flex; flex-direction:column; align-items:center; width:12%">
+                      <div style="background:var(--color-secondary); width:100%; height:60px; border-top-left-radius:4px; border-top-right-radius:4px;"></div>
+                      <span style="font-size:0.7rem; color:var(--text-muted); margin-top:8px;">20:00</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Daily operational report metrics summary -->
+                <div style="background:var(--bg-card); border:var(--glass-border); padding:20px; border-radius:12px; display:flex; flex-direction:column; justify-content:space-between;">
+                  <div>
+                    <h4 style="margin-bottom:12px;">AI Matchday Insights Summary</h4>
+                    <p style="font-size:0.8rem; line-height:1.4; color:var(--text-secondary)">
+                      Analysis of Gate A metrics indicates ticket scanning delays caused by hardware mismatch in Terminal 4. Recommend prioritizing QR validation over NFC validation for high-traffic entry lines next match.
+                    </p>
+                  </div>
+                  
+                  <div style="border-top:1px dashed var(--border-color); padding-top:16px; margin-top:16px;">
+                    <div class="flex-row-space" style="font-size:0.75rem;">
+                      <span>Total scanned entries:</span>
+                      <strong>68,420 / 72,000</strong>
+                    </div>
+                    <div class="flex-row-space" style="font-size:0.75rem; margin-top:4px;">
+                      <span>Concessions transactions:</span>
+                      <strong>$142,500 total</strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- SIM PAGE 9: SETTINGS -->
+            <div id="settings-page" class="sim-page">
+              <h2 style="margin-bottom:24px;">System Preferences & Configuration</h2>
+
+              <div class="study-card" style="padding:24px; max-width:600px;">
+                <form id="settings-form" onsubmit="event.preventDefault(); alert('Preferences saved!');">
+                  <div style="display:flex; flex-direction:column; gap:16px;">
+                    
+                    <div>
+                      <label style="font-size:0.8rem; font-weight:700; display:block; margin-bottom:4px;">Preferred Language Localization</label>
+                      <select aria-label="Select System Language">
+                        <option value="en">English (US)</option>
+                        <option value="es">Español (ES)</option>
+                        <option value="ar">العربية (AR)</option>
+                        <option value="pt">Português (PT)</option>
+                      </select>
+                    </div>
+
+                    <div>
+                      <label style="font-size:0.8rem; font-weight:700; display:block; margin-bottom:4px;">System Accessibility Settings</label>
+                      <div style="display:flex; flex-direction:column; gap:8px; margin-top:8px;">
+                        <label style="font-size:0.8rem; display:flex; align-items:center; gap:8px;">
+                          <input type="checkbox" name="screenreader" aria-label="Enable Screen Reader optimization"> Enable Screen Reader optimized labels
+                        </label>
+                        <label style="font-size:0.8rem; display:flex; align-items:center; gap:8px;">
+                          <input type="checkbox" name="highcontrast" id="settings-high-contrast" aria-label="Enable High Contrast Mode"> Forced High Contrast Theme Mode
+                        </label>
+                      </div>
+                    </div>
+
+                    <div>
+                      <label style="font-size:0.8rem; font-weight:700; display:block; margin-bottom:4px;">AI Push Notification Prefs</label>
+                      <div style="display:flex; flex-direction:column; gap:8px; margin-top:8px;">
+                        <label style="font-size:0.8rem; display:flex; align-items:center; gap:8px;">
+                          <input type="checkbox" name="alert-wait" checked aria-label="Alert when concession waits are under 5 mins"> Alert when concession waits drop below 5 min
+                        </label>
+                        <label style="font-size:0.8rem; display:flex; align-items:center; gap:8px;">
+                          <input type="checkbox" name="alert-sos" checked aria-label="Enable emergency broadcaster warnings"> Force emergency broadcast warnings to lockscreen
+                        </label>
+                      </div>
+                    </div>
+
+                    <div style="margin-top:16px;">
+                      <button type="submit" class="btn-primary">Save Configuration</button>
+                    </div>
+
+                  </div>
+                </form>
+              </div>
+            </div>
+
+          </main>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           VIEW 3: DESIGN SYSTEM & COMPONENT LIBRARY
+           ========================================== -->
+      <section id="design-system" class="view-section">
+        <div class="design-system-shell">
+          
+          <!-- Design System Sidebar -->
+          <aside class="ds-sidebar">
+            <h4 style="margin-bottom:16px; color:var(--color-secondary);">Token Navigation</h4>
+            <div style="display:flex; flex-direction:column; gap:8px;">
+              <a href="#ds-colors" style="color:var(--text-secondary); text-decoration:none; font-size:0.85rem; font-weight:600;"><i class="fas fa-palette"></i> Color Tokens</a>
+              <a href="#ds-typography" style="color:var(--text-secondary); text-decoration:none; font-size:0.85rem; font-weight:600;"><i class="fas fa-font"></i> Typography Scale</a>
+              <a href="#ds-buttons" style="color:var(--text-secondary); text-decoration:none; font-size:0.85rem; font-weight:600;"><i class="fas fa-hand-pointer"></i> Button Variants</a>
+              <a href="#ds-cards" style="color:var(--text-secondary); text-decoration:none; font-size:0.85rem; font-weight:600;"><i class="fas fa-clone"></i> Glass Cards</a>
+              <a href="#ds-forms" style="color:var(--text-secondary); text-decoration:none; font-size:0.85rem; font-weight:600;"><i class="fas fa-edit"></i> Inputs & Fields</a>
+              <a href="#ds-badges" style="color:var(--text-secondary); text-decoration:none; font-size:0.85rem; font-weight:600;"><i class="fas fa-tags"></i> Status Badges</a>
+            </div>
+          </aside>
+
+          <!-- Design System Content Area -->
+          <main class="ds-content-area" aria-label="Design System Documentation">
+            
+            <!-- Colors -->
+            <section id="ds-colors" class="ds-section">
+              <h2>Color Tokens</h2>
+              <p>Curated brand colors to convey system reliability, actions, warnings, and error-free emergency instructions.</p>
+              
+              <div class="ds-flex">
+                <div class="color-token-card">
+                  <div class="color-token-preview" style="background:#0F172A;"></div>
+                  <div class="color-token-meta">
+                    <h5>Primary Blue</h5>
+                    <span>#0F172A</span>
+                  </div>
+                </div>
+                <div class="color-token-card">
+                  <div class="color-token-preview" style="background:#06B6D4;"></div>
+                  <div class="color-token-meta">
+                    <h5>Electric Cyan</h5>
+                    <span>#06B6D4</span>
+                  </div>
+                </div>
+                <div class="color-token-card">
+                  <div class="color-token-preview" style="background:#10B981;"></div>
+                  <div class="color-token-meta">
+                    <h5>Emerald Green</h5>
+                    <span>#10B981</span>
+                  </div>
+                </div>
+                <div class="color-token-card">
+                  <div class="color-token-preview" style="background:#F59E0B;"></div>
+                  <div class="color-token-meta">
+                    <h5>Amber Alert</h5>
+                    <span>#F59E0B</span>
+                  </div>
+                </div>
+                <div class="color-token-card">
+                  <div class="color-token-preview" style="background:#EF4444;"></div>
+                  <div class="color-token-meta">
+                    <h5>Danger Red</h5>
+                    <span>#EF4444</span>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Typography -->
+            <section id="ds-typography" class="ds-section">
+              <h2>Typography Scale</h2>
+              <p>Leveraging high-readability fonts "Outfit" for headings and "Plus Jakarta Sans" for body elements.</p>
+              
+              <div style="background:var(--bg-card); border:var(--glass-border); padding:24px; border-radius:12px; display:flex; flex-direction:column; gap:16px;">
+                <div>
+                  <span style="font-size:0.75rem; color:var(--text-muted);">Hero Title (Outfit Heavy)</span>
+                  <h1 style="font-size:3rem; line-height:1.1;">StadiumSense AI</h1>
+                </div>
+                <div>
+                  <span style="font-size:0.75rem; color:var(--text-muted);">H2 Heading (Outfit Bold)</span>
+                  <h2>Interactive Stadium Maps</h2>
+                </div>
+                <div>
+                  <span style="font-size:0.75rem; color:var(--text-muted);">Body Copy (Plus Jakarta Sans)</span>
+                  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut feugiat nisl in nibh elementum, quis tristique erat ultrices.</p>
+                </div>
+              </div>
+            </section>
+
+            <!-- Buttons -->
+            <section id="ds-buttons" class="ds-section">
+              <h2>Button States</h2>
+              <p>Interactive states supporting hover transforms, active presses, and high contrast visibility.</p>
+              
+              <div class="ds-flex">
+                <button class="btn-primary" aria-label="Example Primary Button">Primary Button</button>
+                <button class="btn-secondary" aria-label="Example Secondary Button">Secondary Action</button>
+                <button class="btn-primary" style="background:var(--color-danger)" aria-label="Example Danger Button">Danger Button</button>
+              </div>
+            </section>
+
+            <!-- Glass Cards -->
+            <section id="ds-cards" class="ds-section">
+              <h2>Rounded Glassmorphic Cards</h2>
+              <p>Layered cards utilizing backdrop blurs to preserve UI spatial context on top of complex heatmaps.</p>
+              
+              <div class="ds-flex">
+                <div class="study-card" style="width:300px;">
+                  <h3>Header Title</h3>
+                  <p>Glassmorphic cards incorporate transparent colors matching the local theme mode to stay clean and readable.</p>
+                </div>
+              </div>
+            </section>
+
+            <!-- Inputs -->
+            <section id="ds-forms" class="ds-section">
+              <h2>Forms & Inputs</h2>
+              <p>Fully keyboard navigable, descriptive forms using subtle focus-border glows.</p>
+              
+              <div style="max-width:400px; display:flex; flex-direction:column; gap:12px;">
+                <input type="text" placeholder="Enter seat range (e.g. 104)..." aria-label="Example text field">
+                <select aria-label="Example select drop down">
+                  <option>Select gate entrance...</option>
+                  <option>Gate D</option>
+                  <option>Gate E</option>
+                </select>
+              </div>
+            </section>
+
+            <!-- Badges -->
+            <section id="ds-badges" class="ds-section">
+              <h2>Status Indicator Badges</h2>
+              <p>Visual chips flagging the status of incidents, staff, and stadium capacities.</p>
+              
+              <div class="ds-flex">
+                <span class="incident-badge critical">Critical Emergency</span>
+                <span class="incident-badge warning">Warning Alert</span>
+                <span class="incident-badge info">Normal Info</span>
+              </div>
+            </section>
+
+          </main>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- ==========================================
+       COMMAND PALETTE BACKDROP
+       ========================================== -->
+  <div id="cmd-palette" class="cmd-palette-backdrop" role="dialog" aria-modal="true" aria-labelledby="cmd-title">
+    <div class="cmd-palette-box">
+      <div style="padding: 16px; border-bottom: 1px solid var(--border-color); display:flex; align-items:center; gap:12px;">
+        <i class="fas fa-search text-cyan" style="font-size:1.1rem;"></i>
+        <input id="cmd-input" type="search" placeholder="Type a command to jump directly..." aria-label="Command search field" style="border:none; background:transparent; padding:0; font-size:1rem; width:100%; focus:none;">
+      </div>
+      <div class="cmd-palette-results">
+        <!-- Injected via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       FLOATING AI WIDGET
+       ========================================== -->
+  <button id="float-ai-widget" class="floating-ai-btn" title="Open AI Assistant" aria-label="Launch AI Assistant floating shortcut">
+    <i class="fas fa-comment-dots"></i>
+  </button>
+
+  <!-- ==========================================
+       EMERGENCY SOS OVERLAY SCREEN
+       ========================================== -->
+  <div id="emergency-overlay" class="evacuation-active-overlay" role="dialog" aria-modal="true">
+    <i class="fas fa-exclamation-triangle" style="font-size:5rem; color:var(--color-danger); margin-bottom:24px; animation: bounceCenter 1.5s infinite ease-in-out;"></i>
+    <h1 style="color:white; font-size:3rem; line-height:1.2; margin-bottom:16px;">EVACUATION PROTOCOL ACTIVE</h1>
+    <p style="font-size:1.2rem; max-width:600px; color:#E2E8F0; margin-bottom:32px;">
+      Please leave your seats immediately and walk towards the nearest indicated exit signs. Avoid elevators. Assist children and disabled individuals around you.
+    </p>
+    <div style="display:flex; flex-direction:column; align-items:center; gap:12px;">
+      <h3 style="color:var(--color-secondary);">Shortest Path Out: GATE D & GATE F</h3>
+      <p style="font-size:0.95rem; color:var(--text-muted)">Emergency personnel have been dispatched to Section 102/104.</p>
+    </div>
+    
+    <button id="cancel-evacuation" class="btn-secondary" style="margin-top: 48px; border-color:var(--color-danger); color:var(--color-danger); background:none;" aria-label="Cancel evacuation testing mode">
+      Cancel Emergency Mode
+    </button>
+  </div>
+
+  <!-- ==========================================
+       MODAL DIALOG: AI OPERATIONS SUMMARY REPORT
+       ========================================== -->
+  <!-- MANDATORY: closedby="any" handles backdrop clicks for light-dismiss -->
+  <dialog id="ops-ai-report-dialog" closedby="any" aria-labelledby="dialog-ops-title" style="margin: auto; max-width:550px; background:var(--bg-surface); color:var(--text-primary); border:var(--glass-border); border-radius:12px; padding:24px; box-shadow:var(--shadow-xl);">
+    <form method="dialog" style="display:flex; flex-direction:column; gap:16px;">
+      <h3 id="dialog-ops-title" style="display:flex; align-items:center; gap:8px;">
+        <i class="fas fa-wand-magic-sparkles text-cyan"></i> AI-Generated Operations Summary
+      </h3>
+      <p style="font-size:0.85rem; line-height:1.5; color:var(--text-secondary);">
+        Matchday 3 summary compiled at 22:30. Systems detected a total attendance load of 68,420 fans. 
+        Concourse Sector 102 reported high density levels during pre-match (18:15-18:45), resolved by volunteer re-routing. 
+        Waste inventory levels remained within green limits. Average concessions queue waiting times resolved at 4.2 minutes.
+      </p>
+      
+      <div style="display:flex; flex-direction:column; gap:8px;">
+        <h4 style="font-size:0.9rem; color:var(--color-secondary)">Strategic Recommendations:</h4>
+        <ul style="font-size:0.8rem; padding-left:16px; color:var(--text-secondary);">
+          <li>Deploy +15 volunteer crowd managers to East Corridor for pre-match.</li>
+          <li>Redirect excess transit shuttles to Gate D transit terminal during peak ingress.</li>
+        </ul>
+      </div>
+
+      <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:8px;">
+        <button class="btn-secondary" type="submit">Dismiss</button>
+        <button class="btn-primary" type="button" onclick="alert('Operations report saved to logs.'); document.getElementById('ops-ai-report-dialog').close();">Download Report</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Fallback script for dialog light dismiss on unsupported browsers -->
+  <script>
+    const dialogElement = document.getElementById('ops-ai-report-dialog');
+    if (dialogElement && !('closedBy' in HTMLDialogElement.prototype)) {
+      dialogElement.addEventListener('click', (event) => {
+        if (event.target !== dialogElement) return;
+        const rect = dialogElement.getBoundingClientRect();
+        const isInside = (
+          rect.top <= event.clientY &&
+          event.clientY <= rect.top + rect.height &&
+          rect.left <= event.clientX &&
+          event.clientX <= rect.left + rect.width
+        );
+        if (!isInside) {
+          dialogElement.close();
+        }
+      });
+    }
+  </script>
+
+  <script src="app.js"></script>
+</body>
+</html>
